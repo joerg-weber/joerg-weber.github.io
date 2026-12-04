@@ -13,8 +13,8 @@ profile:
     <p>Oskar-Morgenstern-Platz 1</p>
     <p>1090 Vienna, Austria</p>
 
-news: true # includes a list of news items
-activities: true # includes a list of upcoming activities items
+news: false # includes a list of news items
+activities: false # includes a list of upcoming activities items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
@@ -23,7 +23,23 @@ I am a postdoctoral fellow in mathematics at the [University of Vienna](https://
 
 My research concerns the analytical study of nonlinear partial differential equations, in particular within the scope of fluid mechanics and kinetic theory. My main interests include
 
-<ul>
+ <ul>
+  <li>in fluid mechanics
+    <ul>
+      <li>steady water waves modelled by the full Euler equations,</li>
+      <li>their rigorous construction mainly by bifurcation methods and their structural properties,</li>
+      <li>geophysical water waves,</li>
+      <li>mountain waves;</li>
+    </ul>
+  </li>
+  <li>in kinetic theory
+    <ul>
+      <li>analysis of kinetic equations such as Vlasov&ndash;Poisson or Vlasov&ndash;Maxwell,</li>
+      <li>optimal control problems arising in plasma physics.</li>
+    </ul>
+  </li>
+</ul>
+<!-- <ul>
   <li>in oceanic fluid mechanics
     <ul>
       <li>steady water waves modelled by the full Euler equations,</li>
@@ -45,6 +61,6 @@ My research concerns the analytical study of nonlinear partial differential equa
       <li>construction and stability of confined stationary plasmas.</li>
     </ul>
   </li>
-</ul>
+</ul> -->
 
 I am co-organising the [Partial Differential Equations and Mathematical Physics Seminar](https://mathematik.univie.ac.at/en/research/seminars/partial-differential-equations-and-mathematical-physics-seminar) at the University of Vienna.
